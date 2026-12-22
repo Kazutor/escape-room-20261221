@@ -25,4 +25,7 @@ export const sfx = {
   error:  () => { tone(220, 0, 0.16, 'square', 0.07); tone(185, 0.14, 0.22, 'square', 0.07); },
   denied: () => tone(196, 0, 0.18, 'square', 0.06),
   win:    () => [523, 659, 784, 1046, 1318].forEach((f, i) => tone(f, i * 0.13, 0.34, 'triangle', 0.13)),
+  uv:     () => { tone(1175, 0, 0.16, 'sine', 0.07); tone(1568, 0.08, 0.22, 'sine', 0.06); },
+  gear:   () => { tone(180, 0, 0.09, 'square', 0.08); tone(120, 0.05, 0.12, 'triangle', 0.1); },
+  alarm:  () => [0, 0.22, 0.44].forEach((t0) => { tone(880, t0, 0.16, 'square', 0.06); tone(622, t0 + 0.11, 0.16, 'square', 0.06); }),
 };
