@@ -1,10 +1,11 @@
-// The Clockmaker's Vault — make.fun best-escape-room-game-20261221-1600 entry (Node 22,
+// The Clockmaker's Vault II — make.fun best-escape-room-game-20261221-1600 entry (Node 22,
 // standard library only). The game is this directory's game/ folder: plain static files a
 // desktop browser loads offline (game/index.html + ES modules, no library, no network).
 // This program hands it in: it copies game/ and screenshots/ beside this file to /output
 // and writes /output/dossier.json, the summary the judge reads, with the vendored make.fun
-// library. One room in a single frame, 3 locks (desk drawer → safe keypad → vault door),
-// a code hidden in plain sight on the stopped clock (7:42), a 5-slot inventory, 600 s.
+// library. One room in a single frame, 3 locks (desk drawer → safe keypad + 3-gear dial →
+// vault door), a code hidden in plain sight on the stopped clock (7:42), a second clue in
+// glowing UV wall writing (gears 3·7·5), an escape-plan checklist HUD, 6-slot inventory, 600 s.
 //
 // Serve locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
